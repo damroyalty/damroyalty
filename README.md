@@ -1,7 +1,6 @@
 <p align=center><h1>damroyalty 🥀 </h1><p>  
 hi  
 
-IRL<br>
 [socials](https://devroyalty.carrd.co/)🔘[Twitter](https://twitter.com/devsakura)🔘[Instagram](https://www.instagram.com/devsakura_)
 
 
